@@ -1,0 +1,6 @@
+2026-08-27T09:12:01Z INFO app-server started
+2026-08-27T09:41:07Z WARN disk usage on /var at 82%
+2026-08-27T10:02:44Z ERROR connection to db-2 timed out after 5000ms
+2026-08-27T10:02:51Z ERROR connection to db-2 timed out after 5000ms
+2026-08-27T10:15:30Z WARN disk usage on /var at 91%
+2026-08-27T10:16:02Z FATAL out of disk space writing to /var/log/app.log

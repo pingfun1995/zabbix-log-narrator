@@ -1,0 +1,17 @@
+{
+  "zabbix": {
+    "apiUrl": "https://zabbix.example.com/api_jsonrpc.php",
+    "apiToken": "YOUR_ZABBIX_API_TOKEN",
+    "hoursBack": 24
+  },
+  "logs": [
+    {
+      "path": "./sample-logs/app.log",
+      "label": "app-server",
+      "levels": ["ERROR", "WARN", "FATAL", "CRITICAL"]
+    }
+  ],
+  "output": {
+    "dir": "./reports"
+  }
+}

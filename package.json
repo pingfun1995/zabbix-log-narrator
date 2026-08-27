@@ -1,0 +1,15 @@
+{
+  "name": "zabbix-log-narrator",
+  "version": "0.1.0",
+  "description": "Turns Zabbix problems and log files into a plain-language narrative report instead of a dashboard.",
+  "type": "module",
+  "bin": {
+    "narrate": "./index.js"
+  },
+  "scripts": {
+    "narrate": "node index.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.68.0"
+  }
+}
